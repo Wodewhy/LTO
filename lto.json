@@ -1,38 +1,6 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
-  {
-   "chain": "Dairy Queen",
-   "name": "Spellbound Series",
-   "desc": "Bubble Brew DQ Sparkler, Enchanted Oreo Blizzard and Ghost Pepper Sauce.",
-   "start": null,
-   "end": "2026-11-01",
-   "src": "Food Republic",
-   "url": "",
-   "first_seen": "2026-10-14",
-   "last_post": "2026-10-14",
-   "slug": "dairy-queen-spellbound-series",
-   "cat": "icecream",
-   "icon": "🍦",
-   "hue": 200,
-   "photo_ok": false
-  },
-  {
-   "chain": "Papa Johns",
-   "name": "Jack-O'-Lantern Pizza",
-   "desc": "Unsliced, pumpkin-shaped thin-crust pizza decorated with a pepperoni smile and eyes and olive pupils. Starts at $11.99; price varies by location.",
-   "start": null,
-   "end": "2026-11-01",
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/papa-johns-jack-o-lantern-pizza-halloween-2026.html",
-   "last_post": "2026-10-22",
-   "first_seen": "2026-10-23",
-   "slug": "papa-johns-jack-o-lantern-pizza",
-   "cat": "pizza",
-   "icon": "🍕",
-   "hue": 8,
-   "photo_ok": false
-  },
   {
    "chain": "Wingstop",
    "name": "Sour Patch Kids Wicked Punch",
