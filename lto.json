@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
-  {
-   "chain": "Wingstop",
-   "name": "Sour Patch Kids Wicked Punch",
-   "desc": "Limited-time sour-then-sweet redberry glaze on bone-in or boneless wings, made with Sour Patch Kids. Club Wingstop members get early access Oct 23.",
-   "start": "2026-10-27",
-   "end": "2026-11-05",
-   "src": "The Fast Food Post",
-   "url": "https://www.fastfoodpost.com/wingstop-debuts-new-sour-patch-kids-wicked-punch-glazed-wings/",
-   "last_post": "2026-10-14",
-   "first_seen": "2026-10-14",
-   "slug": "wingstop-sour-patch-kids-wicked-punch",
-   "cat": "chicken",
-   "icon": "🍗",
-   "hue": 38,
-   "photo_ok": false
-  },
   {
    "chain": "Crumbl",
    "name": "Frozen Hot Chocolate Cookie",
