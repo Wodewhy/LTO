@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
   {
    "chain": "Crumbl",
@@ -2351,38 +2351,6 @@
    "cat": "pizza",
    "icon": "🍕",
    "hue": 8,
-   "photo_ok": false
-  },
-  {
-   "chain": "Popeyes",
-   "name": "Bacon and Cheese Honey Chicken Biscuit",
-   "desc": "Biscuit sandwich with a crispy Louisiana-seasoned chicken breast fillet, Havarti cheese, bacon and a honey drizzle. Added to the Honey Chicken Biscuit lineup.",
-   "start": null,
-   "end": null,
-   "src": "The Fast Food Post",
-   "url": "https://www.fastfoodpost.com/popeyes-adds-new-bacon-and-cheese-honey-chicken-biscuit-and-pineapple-beverages/",
-   "last_post": "2026-10-07",
-   "first_seen": "2026-10-14",
-   "slug": "popeyes-bacon-and-cheese-honey-chicken-biscuit",
-   "cat": "sandwich",
-   "icon": "🥪",
-   "hue": 85,
-   "photo_ok": false
-  },
-  {
-   "chain": "Popeyes",
-   "name": "Pineapple Beverages",
-   "desc": "New pineapple-flavored drinks added to menus at participating locations nationwide. Specific drink details were not given.",
-   "start": null,
-   "end": null,
-   "src": "The Fast Food Post",
-   "url": "https://www.fastfoodpost.com/popeyes-adds-new-bacon-and-cheese-honey-chicken-biscuit-and-pineapple-beverages/",
-   "last_post": "2026-10-07",
-   "first_seen": "2026-10-14",
-   "slug": "popeyes-pineapple-beverages",
-   "cat": "drink",
-   "icon": "🥤",
-   "hue": 185,
    "photo_ok": false
   },
   {
