@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
    "chain": "Buffalo Wild Wings",
@@ -2255,22 +2255,6 @@
    "cat": "chicken",
    "icon": "🍗",
    "hue": 38,
-   "photo_ok": false
-  },
-  {
-   "chain": "Shake Shack",
-   "name": "Big Shack",
-   "desc": "Returning burger with two quarter-pound Angus beef patties, two slices of American cheese, lettuce, tomato, pickles, onions and Shack sauce.",
-   "start": null,
-   "end": null,
-   "src": "The Fast Food Post",
-   "url": "https://www.fastfoodpost.com/shake-shack-welcomes-back-the-big-shack/",
-   "last_post": "2026-10-09",
-   "first_seen": "2026-10-14",
-   "slug": "shake-shack-big-shack",
-   "cat": "burger",
-   "icon": "🍔",
-   "hue": 28,
    "photo_ok": false
   },
   {
