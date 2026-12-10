@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
-  {
-   "chain": "Buffalo Wild Wings",
-   "name": "Fright Feast Menu",
-   "desc": "Halloween-themed limited menu at participating locations.",
-   "start": null,
-   "end": "2026-11-09",
-   "src": "Brand Eating",
-   "url": "",
-   "first_seen": "2026-10-14",
-   "last_post": "2026-10-14",
-   "slug": "buffalo-wild-wings-fright-feast-menu",
-   "cat": "chicken",
-   "icon": "🍗",
-   "hue": 38,
-   "photo_ok": false
-  },
   {
    "chain": "Crumbl",
    "name": "Scoopable Cookie Dough",
