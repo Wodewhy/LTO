@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
   {
    "chain": "Crumbl",
@@ -1327,54 +1327,6 @@
    "cat": "coffee",
    "icon": "☕",
    "hue": 25,
-   "photo_ok": false
-  },
-  {
-   "chain": "Dutch Bros",
-   "name": "Unicorn Blood",
-   "desc": "Former secret menu drink with almond, strawberry and white chocolate. Offered as a Rebel, lemonade, Myst Energy Refresher or sparkling soda, iced or blended.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/dutch-bros-unicorn-blood-vampire-slayer-halloween-2026.html",
-   "last_post": "2026-10-12",
-   "first_seen": "2026-10-14",
-   "slug": "dutch-bros-unicorn-blood",
-   "cat": "drink",
-   "icon": "🥤",
-   "hue": 185,
-   "photo_ok": false
-  },
-  {
-   "chain": "Dutch Bros",
-   "name": "Vampire Slayer",
-   "desc": "Former secret menu drink with pomegranate and strawberry syrups. Offered as a Rebel, lemonade, Myst Energy Refresher or sparkling soda, iced or blended.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/dutch-bros-unicorn-blood-vampire-slayer-halloween-2026.html",
-   "last_post": "2026-10-12",
-   "first_seen": "2026-10-14",
-   "slug": "dutch-bros-vampire-slayer",
-   "cat": "drink",
-   "icon": "🥤",
-   "hue": 185,
-   "photo_ok": false
-  },
-  {
-   "chain": "Dutch Bros",
-   "name": "Freeze-Dried Fruity Candy Topping",
-   "desc": "Freeze-dried fruity candy that can be added to any drink for free, while supplies last, as part of the Halloween lineup.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/dutch-bros-unicorn-blood-vampire-slayer-halloween-2026.html",
-   "last_post": "2026-10-12",
-   "first_seen": "2026-10-14",
-   "slug": "dutch-bros-freeze-dried-fruity-candy-topping",
-   "cat": "drink",
-   "icon": "🥤",
-   "hue": 185,
    "photo_ok": false
   },
   {
