@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
   {
    "chain": "Crumbl",
@@ -978,22 +978,6 @@
    "photo_ok": false
   },
   {
-   "chain": "Chili's",
-   "name": "Chicken Parm Big Crispy",
-   "desc": "Big Crispy chicken sandwich with fried mozzarella and marinara on a toasted bun. Comes with fries, white cheddar mac & cheese, marinara and ranch.",
-   "start": "2026-10-20",
-   "end": null,
-   "src": "The Fast Food Post",
-   "url": "https://www.fastfoodpost.com/chilis-launches-new-chicken-parm-big-crispy-sandwich/",
-   "last_post": "2026-10-13",
-   "first_seen": "2026-10-14",
-   "slug": "chilis-chicken-parm-big-crispy",
-   "cat": "sandwich",
-   "icon": "🥪",
-   "hue": 85,
-   "photo_ok": false
-  },
-  {
    "chain": "Chipotle",
    "name": "Smoked Brisket",
    "desc": "Returning protein of brisket seasoned with smoked serrano and chipotle peppers, mesquite-smoked, seared, tossed in smoky chili sauce, and chopped in small batch",
@@ -1068,22 +1052,6 @@
    "first_seen": "2026-10-14",
    "last_post": "2026-10-23",
    "slug": "dunkin-halloween-menu",
-   "cat": "coffee",
-   "icon": "☕",
-   "hue": 25,
-   "photo_ok": false
-  },
-  {
-   "chain": "Dunkin'",
-   "name": "Avengers: Doomsday Menu",
-   "desc": "Themed lineup of drinks and donuts: Captain'ccino, Cloud Lattes, Refreshers, lemonade, energy drink, Doomsday and Avenging donuts and Munchkins.",
-   "start": "2026-11-04",
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/dunkin-new-avengers-doomsday-menu.html",
-   "last_post": "2026-10-13",
-   "first_seen": "2026-10-14",
-   "slug": "dunkin-avengers-doomsday-menu",
    "cat": "coffee",
    "icon": "☕",
    "hue": 25,
@@ -2447,38 +2415,6 @@
    "cat": "bakery",
    "icon": "🍩",
    "hue": 330,
-   "photo_ok": false
-  },
-  {
-   "chain": "Taco Bell",
-   "name": "Paris Hilton's Usual",
-   "desc": "$4 combo with a Diablo Ranch Crispy Chicken Crunchwrap Slider, a Crunchy Taco and a medium fountain drink.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/taco-bell-4-dollar-kevin-harts-usual-combo.html",
-   "last_post": "2026-10-13",
-   "first_seen": "2026-10-14",
-   "slug": "taco-bell-paris-hiltons-usual",
-   "cat": "taco",
-   "icon": "🌮",
-   "hue": 48,
-   "photo_ok": false
-  },
-  {
-   "chain": "Taco Bell",
-   "name": "Doja Cat's Usual",
-   "desc": "$4 celebrity combo with a Mexican Pizza and a Spicy Potato Soft Taco.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/taco-bell-4-dollar-kevin-harts-usual-combo.html",
-   "last_post": "2026-10-13",
-   "first_seen": "2026-10-14",
-   "slug": "taco-bell-doja-cats-usual",
-   "cat": "pizza",
-   "icon": "🍕",
-   "hue": 8,
    "photo_ok": false
   },
   {
