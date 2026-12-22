@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
   {
    "chain": "Krispy Kreme",
@@ -735,22 +735,6 @@
    "cat": "burger",
    "icon": "🍔",
    "hue": 28,
-   "photo_ok": false
-  },
-  {
-   "chain": "Chick-fil-A",
-   "name": "Spicy Chick-fil-A Sauce",
-   "desc": "A spicier take on the classic dipping sauce with mustard, smoky tang, subtle sweetness and spicy peppers. Sold in dip cups and 8-oz bottles; permanent addition.",
-   "start": "2026-11-16",
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/new-spicy-chick-fil-a-sauce.html",
-   "last_post": "2026-10-22",
-   "first_seen": "2026-10-23",
-   "slug": "chick-fil-a-spicy-chick-fil-a-sauce",
-   "cat": "sauce",
-   "icon": "🌶️",
-   "hue": 355,
    "photo_ok": false
   },
   {
@@ -1650,22 +1634,6 @@
    "photo_ok": false
   },
   {
-   "chain": "Pizza Hut",
-   "name": "Cheesy Bites Stuffed Crust Pizza",
-   "desc": "Returning hand-tossed pizza with a crust ringed by 28 cheese-stuffed bites, served with marinara for dipping. Participating locations only.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/pizza-hut-cheesy-bites-stuffed-crust-pizza-returns-fall-2026.html",
-   "last_post": "2026-10-22",
-   "first_seen": "2026-10-22",
-   "slug": "pizza-hut-cheesy-bites-stuffed-crust-pizza",
-   "cat": "pizza",
-   "icon": "🍕",
-   "hue": 8,
-   "photo_ok": false
-  },
-  {
    "chain": "Popeyes",
    "name": "Cajun Onion Rings",
    "desc": "Returning side of thick-cut onion rings with Cajun seasoning, fried crispy and served with a cup of Buttermilk Ranch for dipping.",
@@ -1903,38 +1871,6 @@
    "cat": "bakery",
    "icon": "🍩",
    "hue": 330,
-   "photo_ok": false
-  },
-  {
-   "chain": "Taco Bell",
-   "name": "Strawberry Dream Refresca",
-   "desc": "Lemonade Agua Refresca with strawberry flavor, vanilla creamer, and freeze-dried strawberry pieces; $4.49 for a 20-oz Medium.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/taco-bell-introduces-new-dream-refrescas.html",
-   "last_post": "2026-10-22",
-   "first_seen": "2026-10-23",
-   "slug": "taco-bell-strawberry-dream-refresca",
-   "cat": "drink",
-   "icon": "🥤",
-   "hue": 185,
-   "photo_ok": false
-  },
-  {
-   "chain": "Taco Bell",
-   "name": "Pineapple Dragonfruit Dream Refresca",
-   "desc": "Pineapple-flavored slushy blended with vanilla creamer and freeze-dried dragonfruit pieces; $3.99 Regular, $4.19 Large.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/taco-bell-introduces-new-dream-refrescas.html",
-   "last_post": "2026-10-22",
-   "first_seen": "2026-10-23",
-   "slug": "taco-bell-pineapple-dragonfruit-dream-refresca",
-   "cat": "drink",
-   "icon": "🥤",
-   "hue": 185,
    "photo_ok": false
   },
   {
