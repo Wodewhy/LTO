@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   {
    "chain": "Krispy Kreme",
@@ -319,22 +319,6 @@
    "cat": "burger",
    "icon": "🍔",
    "hue": 28,
-   "photo_ok": false
-  },
-  {
-   "chain": "7 Brew",
-   "name": "Frankenchai Matcha Latte",
-   "desc": "Halloween-themed pumpkin chai latte with matcha, spiced chai base, pumpkin sauce and choice of milk, served in a Frankenstein-stitches cup.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/2026-halloween-deals-specials.html",
-   "last_post": "2026-10-23",
-   "first_seen": "2026-10-15",
-   "slug": "7-brew-frankenchai-matcha-latte",
-   "cat": "coffee",
-   "icon": "☕",
-   "hue": 25,
    "photo_ok": false
   },
   {
@@ -674,22 +658,6 @@
    "photo_ok": false
   },
   {
-   "chain": "Burger King",
-   "name": "Vampire's Bite Strawberry & Sprite",
-   "desc": "Halloween drink of Sprite blended with strawberry-flavored syrup, served with an edible Sour Punch candy straw.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/2026-halloween-deals-specials.html",
-   "last_post": "2026-10-23",
-   "first_seen": "2026-10-14",
-   "slug": "burger-king-vampires-bite-strawberry-sprite",
-   "cat": "drink",
-   "icon": "🥤",
-   "hue": 185,
-   "photo_ok": false
-  },
-  {
    "chain": "Casey's",
    "name": "Pan Pizza",
    "desc": "New square pan pizza with a thick, fluffy double-zero flour crust, edge-to-edge mozzarella and a crispy cheese crown, available with any pizza build. Permanent ",
@@ -799,22 +767,6 @@
    "cat": "burger",
    "icon": "🍔",
    "hue": 28,
-   "photo_ok": false
-  },
-  {
-   "chain": "Dunkin'",
-   "name": "Halloween Menu",
-   "desc": "Drinks built on Green Apple Dunkin' Zero and Purple Marshmallow Cold Foam; more items teased for Oct 14.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/2026-halloween-deals-specials.html",
-   "first_seen": "2026-10-14",
-   "last_post": "2026-10-23",
-   "slug": "dunkin-halloween-menu",
-   "cat": "coffee",
-   "icon": "☕",
-   "hue": 25,
    "photo_ok": false
   },
   {
@@ -995,22 +947,6 @@
   },
   {
    "chain": "Dutch Bros",
-   "name": "Creepy Crawler",
-   "desc": "Limited-time Halloween drink with blue raspberry, kiwi and vanilla, topped with gummy worms. Offered as a blended or iced Rebel, Myst Energy Refresher, lemonade",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/2026-halloween-deals-specials.html",
-   "last_post": "2026-10-23",
-   "first_seen": "2026-10-22",
-   "slug": "dutch-bros-creepy-crawler",
-   "cat": "drink",
-   "icon": "🥤",
-   "hue": 185,
-   "photo_ok": false
-  },
-  {
-   "chain": "Dutch Bros",
    "name": "Merry Magic drinks",
    "desc": "New blackberry, peach and cherry drinks topped with holiday candy, offered as a Rebel energy drink, Myst Energy Refresher, or lemonade, iced or blended.",
    "start": null,
@@ -1170,22 +1106,6 @@
    "photo_ok": false
   },
   {
-   "chain": "Insomnia Cookies",
-   "name": "Halloween Dessert Trio",
-   "desc": "Seasonal Halloween desserts: Snick-or-Treat cookie, Monster Mash Brookie and Betwixed cookie.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/2026-halloween-deals-specials.html",
-   "last_post": "2026-10-23",
-   "first_seen": "2026-10-25",
-   "slug": "insomnia-cookies-halloween-dessert-trio",
-   "cat": "bakery",
-   "icon": "🍩",
-   "hue": 330,
-   "photo_ok": false
-  },
-  {
    "chain": "Jack in the Box",
    "name": "Doomsday Dipping Box",
    "desc": "Avengers: Doomsday tie-in box with Popcorn Chicken, 2 Mozzarella Sticks, 2 tacos, curly fries, a drink, 3 themed sauces and a blind-bagged collectible magnet.",
@@ -1266,22 +1186,6 @@
    "photo_ok": false
   },
   {
-   "chain": "Jersey Mike's",
-   "name": "Mike's Mini Bundle",
-   "desc": "Value bundle with a choice of any cold mini sub plus a bag of chips, suggested price $7.99, at participating locations.",
-   "start": "2026-10-23",
-   "end": null,
-   "src": "The Fast Food Post",
-   "url": "https://www.fastfoodpost.com/jersey-mikes-launches-new-mikes-mini-bundle-for-7-99/",
-   "last_post": "2026-10-23",
-   "first_seen": "2026-10-23",
-   "slug": "jersey-mikes-mikes-mini-bundle",
-   "cat": "sandwich",
-   "icon": "🥪",
-   "hue": 85,
-   "photo_ok": false
-  },
-  {
    "chain": "Jimmy John's",
    "name": "Picklewich",
    "desc": "Returning sandwich served in a split kosher dill pickle instead of bread. Choices: Vito, Turkey, Ham, Roast Beef, Tuna, Veggie.",
@@ -1359,22 +1263,6 @@
    "cat": "chicken",
    "icon": "🍗",
    "hue": 38,
-   "photo_ok": false
-  },
-  {
-   "chain": "Krispy Kreme",
-   "name": "Halloween Donuts",
-   "desc": "This year's Halloween-themed donut lineup.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/2026-halloween-deals-specials.html",
-   "last_post": "2026-10-23",
-   "first_seen": "2026-10-25",
-   "slug": "krispy-kreme-halloween-donuts",
-   "cat": "bakery",
-   "icon": "🍩",
-   "hue": 330,
    "photo_ok": false
   },
   {
