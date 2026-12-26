@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "chain": "Krispy Kreme",
@@ -754,22 +754,6 @@
    "photo_ok": false
   },
   {
-   "chain": "Culver's",
-   "name": "BBQ Brisket Pub Burger",
-   "desc": "Test-market burger with smoky brisket, beef patty (single, double or triple), BBQ sauce, Wisconsin cheddar and pickles on a cornmeal-dusted potato bun.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/culvers-tests-bbq-brisket-pub-burger.html",
-   "last_post": "2026-10-26",
-   "first_seen": "2026-10-27",
-   "slug": "culvers-bbq-brisket-pub-burger",
-   "cat": "burger",
-   "icon": "🍔",
-   "hue": 28,
-   "photo_ok": false
-  },
-  {
    "chain": "Dunkin'",
    "name": "Cookie Butter Cloud Latte",
    "desc": "Espresso, cookie butter syrup and milk topped with cookie butter cold foam and cookie butter crumbles.",
@@ -1327,22 +1311,6 @@
    "cat": "coffee",
    "icon": "☕",
    "hue": 25,
-   "photo_ok": false
-  },
-  {
-   "chain": "McDonald's",
-   "name": "McRib",
-   "desc": "Seasoned boneless pork patty shaped like ribs, with barbecue sauce, slivered onions and pickles on a toasted cornmeal-dusted roll. Select locations only.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/mcdonalds-mcrib-fall-2026.html",
-   "last_post": "2026-10-26",
-   "first_seen": "2026-10-27",
-   "slug": "mcdonalds-mcrib",
-   "cat": "burger",
-   "icon": "🍔",
-   "hue": 28,
    "photo_ok": false
   },
   {
