@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "chain": "Cold Stone Creamery",
@@ -402,22 +402,6 @@
    "photo_ok": false
   },
   {
-   "chain": "BJ's Restaurant & Brewhouse",
-   "name": "Nutella Gone Bananas Pizookie",
-   "desc": "Banana bread cookie base topped with two scoops of vanilla bean ice cream, Nutella drizzle and crushed hazelnuts. Limited time, while supplies last.",
-   "start": null,
-   "end": null,
-   "src": "Brand Eating",
-   "url": "https://www.brandeating.com/2026/10/bjs-debuts-new-nutella-banana-pizookie.html",
-   "last_post": "2026-10-30",
-   "first_seen": "2026-11-01",
-   "slug": "bjs-restaurant-brewhouse-nutella-gone-bananas-pizookie",
-   "cat": "icecream",
-   "icon": "🍦",
-   "hue": 200,
-   "photo_ok": false
-  },
-  {
    "chain": "Baskin-Robbins",
    "name": "Triple Treat Feast Ice Cream",
    "desc": "Spice cake and pumpkin pie ice cream with pecan pralines, spice cake pieces, and brown sugar swirls.",
@@ -559,22 +543,6 @@
    "cat": "chicken",
    "icon": "🍗",
    "hue": 38,
-   "photo_ok": false
-  },
-  {
-   "chain": "Casey's",
-   "name": "Pan Pizza",
-   "desc": "New square pan pizza with a thick, fluffy double-zero flour crust, edge-to-edge mozzarella and a crispy cheese crown, available with any pizza build. Permanent ",
-   "start": null,
-   "end": null,
-   "src": "The Fast Food Post",
-   "url": "https://www.fastfoodpost.com/caseys-adds-new-pan-pizza-to-permanent-menu/",
-   "last_post": "2026-10-30",
-   "first_seen": "2026-10-31",
-   "slug": "caseys-pan-pizza",
-   "cat": "pizza",
-   "icon": "🍕",
-   "hue": 8,
    "photo_ok": false
   },
   {
